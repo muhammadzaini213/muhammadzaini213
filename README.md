@@ -31,9 +31,10 @@ Building gameplay systems that are scalable, reusable, and optimized for rapid i
 <table>
   <tr>
     <td align="center" width="33%"><a href="https://sleepymor.itch.io/yappie-cleaning-service"><img src="https://github.com/user-attachments/assets/fdba2393-ee85-4161-a37f-a169b41d1336" width="100%" alt="YAPPIE CLEANING SERVICE" /></a></td>
-    <td align="center" width="33%"><a href="https://slafurrystudios.itch.io/concept-wars"><strong>CONCEPT WARS</strong></a></td>
+    <td align="center" width="33%"><a href="https://slafurrystudios.itch.io/concept-wars"><img src="https://github.com/user-attachments/assets/87730928-d3e4-4514-8931-1906d2998182" width="100%" alt="PANDORA SNAKE" /></a></td>
     <td align="center" width="33%"><a href="https://lordzaini.itch.io/pandoras-snake"><img src="https://github.com/user-attachments/assets/7029ae91-e8d0-42f5-ba98-6b0c0ba8256d" width="100%" alt="PANDORA SNAKE" /></a></td>
   </tr>
+
   <tr>
     <td align="center" valign="top"><br/>
       <strong>YAPPIE CLEANING SERVICE</strong><br/>
@@ -42,7 +43,7 @@ Building gameplay systems that are scalable, reusable, and optimized for rapid i
     </td>
     <td align="center" valign="top"><br/>
       <strong>CONCEPT WARS</strong><br/>
-      <sub>PROJECT LEAD · GAME DESIGNER · NARRATIVE DESIGNER · UNITY PROGRAMMER</sub><br/>
+      <sub>PROJECT LEAD · GAME DESIGNER</sub><br/>
       <sub>A pixel-art bullet-hell where you command a squad of living concepts. Dodge, switch fighters at the right moment, and exploit the hierarchy of types to break every boss.</sub>
     </td>
     <td align="center" valign="top"><br/>
