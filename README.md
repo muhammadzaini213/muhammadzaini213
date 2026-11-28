@@ -31,7 +31,7 @@ Building gameplay systems that are scalable, reusable, and optimized for rapid i
 <table>
   <tr>
     <td align="center" width="33%"><a href="https://sleepymor.itch.io/yappie-cleaning-service"><img src="https://github.com/user-attachments/assets/fdba2393-ee85-4161-a37f-a169b41d1336" width="100%" alt="YAPPIE CLEANING SERVICE" /></a></td>
-    <td align="center" width="33%"><a href="https://lordzaini.itch.io/intern-of-the-cosmos"><img src="https://github.com/user-attachments/assets/a517786d-cce6-412a-98ce-ccb5c54430f8" width="100%" alt="INTERN OF THE COSMOS" /></a></td>
+    <td align="center" width="33%"><a href="https://slafurrystudios.itch.io/concept-wars"><strong>CONCEPT WARS</strong></a></td>
     <td align="center" width="33%"><a href="https://lordzaini.itch.io/pandoras-snake"><img src="https://github.com/user-attachments/assets/7029ae91-e8d0-42f5-ba98-6b0c0ba8256d" width="100%" alt="PANDORA SNAKE" /></a></td>
   </tr>
   <tr>
@@ -41,9 +41,9 @@ Building gameplay systems that are scalable, reusable, and optimized for rapid i
       <sub>Developed a 2D top-down RPG for GEMASTIK XVIII, focusing on UI clarity and usability. Designed interface systems to remain readable and responsive.</sub>
     </td>
     <td align="center" valign="top"><br/>
-      <strong>INTERN OF THE COSMOS</strong><br/>
-      <sub>Lead Programmer · Asset Artist · Audio Engineer</sub><br/>
-      <sub>Developed a physics-based 'indirect control' game for GDGOC Game Jam. Engineered custom gravitational pull mechanics and orbital momentum systems.</sub>
+      <strong>CONCEPT WARS</strong><br/>
+      <sub>PROJECT LEAD · GAME DESIGNER · NARRATIVE DESIGNER · UNITY PROGRAMMER</sub><br/>
+      <sub>A pixel-art bullet-hell where you command a squad of living concepts. Dodge, switch fighters at the right moment, and exploit the hierarchy of types to break every boss.</sub>
     </td>
     <td align="center" valign="top"><br/>
       <strong>PANDORA SNAKE</strong><br/>
