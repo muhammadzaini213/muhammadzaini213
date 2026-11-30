@@ -43,7 +43,7 @@ Building gameplay systems that are scalable, reusable, and optimized for rapid i
     </td>
     <td align="center" valign="top"><br/>
       <strong>CONCEPT WARS</strong><br/>
-      <sub>PROJECT LEAD · GAME DESIGNER</sub><br/>
+      <sub>Project Lead · Game Designer</sub><br/>
       <sub>A pixel-art bullet-hell where you command a squad of living concepts. Dodge, switch fighters at the right moment, and exploit the hierarchy of types to break every boss.</sub>
     </td>
     <td align="center" valign="top"><br/>
