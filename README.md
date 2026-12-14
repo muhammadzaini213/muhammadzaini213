@@ -59,7 +59,7 @@ Building gameplay systems that are scalable, reusable, and optimized for rapid i
     </td>
     <td align="center"><br/>
       <a href="https://github.com/muhammadzaini213/TIM-3-GDGoC-UNSRI"><img src="https://img.shields.io/badge/GITHUB-fed001?style=for-the-badge&logo=github&logoColor=1a1a00" /></a>
-      <a href="https://lordzaini.itch.io/intern-of-the-cosmos"><img src="https://img.shields.io/badge/ITCH.IO-2d2d2d?style=for-the-badge&logo=itch.io&logoColor=fed001" /></a>
+      <a href="https://slafurrystudios.itch.io/concept-wars"><img src="https://img.shields.io/badge/ITCH.IO-2d2d2d?style=for-the-badge&logo=itch.io&logoColor=fed001" /></a>
     </td>
     <td align="center"><br/>
       <a href="https://github.com/Slafurry-Studios/Pandora-Snake"><img src="https://img.shields.io/badge/GITHUB-fed001?style=for-the-badge&logo=github&logoColor=1a1a00" /></a>
